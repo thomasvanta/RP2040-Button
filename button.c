@@ -23,13 +23,13 @@
  * @var handlers
  * @brief An array of closure structures for GPIO interrupt handlers
  */
-closure_t handlers[28] = {NULL};
+closure_t handlers[42] = {NULL};
 
 /**
  * @var alarm_ids
  * @brief An array of alarm IDs for button debouncing
  */
-alarm_id_t alarm_ids[28];
+alarm_id_t alarm_ids[42];
 
 /**
  * @brief Handles a button alarm
